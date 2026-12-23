@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T02:34:26.777118+00:00",
-  "total_models": 54,
-  "free_models": 51,
+  "generated_at": "2026-12-23T01:04:44.420743+00:00",
+  "total_models": 55,
+  "free_models": 52,
   "paid_models": 3,
   "models": [
     {
@@ -170,6 +170,24 @@
       "id": "@cf/baai/bge-reranker-base",
       "display_name": "Bge Reranker Base",
       "detail_url": "https://developers.cloudflare.com/workers-ai/models/bge-reranker-base/index.md",
+      "is_free": true,
+      "is_paid": false,
+      "country": "China",
+      "task_type": "text-embeddings",
+      "task_type_zh": "文字嵌入",
+      "tool_calling": "❌ 不支援",
+      "deprecated": "",
+      "deprecation_date": null,
+      "pricing": {},
+      "rpm": 3000,
+      "rpm_note": "",
+      "free_neurons_day": 10000,
+      "est_free_requests": "N/A"
+    },
+    {
+      "id": "@cf/baai/bge-reranker-base-v2",
+      "display_name": "Bge Reranker Base V2",
+      "detail_url": "https://developers.cloudflare.com/workers-ai/models/bge-reranker-base-v2/index.md",
       "is_free": true,
       "is_paid": false,
       "country": "China",
